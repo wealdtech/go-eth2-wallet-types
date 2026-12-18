@@ -140,3 +140,4 @@ linters:
   # https://golangci-lint.run/usage/linters/#disabled-by-default
   disable:
     - depguard
+    - iface
